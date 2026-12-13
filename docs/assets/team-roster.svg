@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-label="SIH 2026 Team MayaJaal Roster">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="100%" stop-color="#0a1625"/>
+    </linearGradient>
+    <pattern id="tGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .hd { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .mn { font-family: 'Consolas', 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="260" rx="16" fill="url(#tBg)"/>
+  <rect width="1280" height="260" rx="16" fill="url(#tGrid)"/>
+  <rect x="1.5" y="1.5" width="1277" height="257" rx="15" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="36" y="40" fill="#f8fafc" class="hd" font-size="18" letter-spacing="1">SIH 2026 ENGINEERING COMMAND  //  TEAM MAYAJAAL (PS: SIH26187)</text>
+  <rect x="980" y="20" width="264" height="28" rx="6" fill="#064e3b" fill-opacity="0.6" stroke="#10b981" stroke-opacity="0.7"/>
+  <text x="1112" y="38.5" text-anchor="middle" fill="#6ee7b7" class="mn" font-size="11.5" font-weight="700">4 CONTRIBUTORS • CORE SQUAD</text>
+
+  <!-- Card 1: Riyan Rajak (Team Leader) -->
+  <g transform="translate(36, 66)">
+    <rect width="286" height="164" rx="12" fill="#091a19" stroke="#10b981" stroke-width="2"/>
+    <rect x="16" y="16" width="122" height="24" rx="5" fill="#065f46" stroke="#34d399" stroke-width="1"/>
+    <text x="77" y="32" text-anchor="middle" fill="#ecfdf5" class="mn" font-size="11" font-weight="700">TEAM LEADER</text>
+    <circle cx="256" cy="28" r="5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="70" fill="#ffffff" class="hd" font-size="20">Riyan Rajak</text>
+    <text x="16" y="92" fill="#34d399" class="mn" font-size="12.5" font-weight="700">@RiyanRajak25</text>
+    <text x="16" y="120" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">System Architecture, Problem</text>
+    <text x="16" y="138" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">Definition &amp; Unified Integration</text>
+  </g>
+
+  <!-- Card 2: Harshit Bisht -->
+  <g transform="translate(343, 66)">
+    <rect width="286" height="164" rx="12" fill="#0b1526" stroke="#38bdf8" stroke-width="1.6"/>
+    <rect x="16" y="16" width="136" height="24" rx="5" fill="#0c2d48" stroke="#38bdf8" stroke-width="1"/>
+    <text x="84" y="32" text-anchor="middle" fill="#bae6fd" class="mn" font-size="11" font-weight="700">TEAM MEMBER</text>
+    <text x="16" y="70" fill="#ffffff" class="hd" font-size="20">Harshit Bisht</text>
+    <text x="16" y="92" fill="#38bdf8" class="mn" font-size="12.5" font-weight="700">@Harshit17x</text>
+    <text x="16" y="120" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">GIS Topology, Camera Grid,</text>
+    <text x="16" y="138" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">Security Hardening &amp; UI UX</text>
+  </g>
+
+  <!-- Card 3: Hariom -->
+  <g transform="translate(650, 66)">
+    <rect width="286" height="164" rx="12" fill="#130f26" stroke="#a855f7" stroke-width="1.6"/>
+    <rect x="16" y="16" width="136" height="24" rx="5" fill="#2e1065" stroke="#a855f7" stroke-width="1"/>
+    <text x="84" y="32" text-anchor="middle" fill="#e9d5ff" class="mn" font-size="11" font-weight="700">TEAM MEMBER</text>
+    <text x="16" y="70" fill="#ffffff" class="hd" font-size="20">Hariom</text>
+    <text x="16" y="92" fill="#c084fc" class="mn" font-size="12.5" font-weight="700">@hariom-1032</text>
+    <text x="16" y="120" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">ONNX Pipelines, ByteTrack Re-ID,</text>
+    <text x="16" y="138" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">ANPR, SFace &amp; Operator Pages</text>
+  </g>
+
+  <!-- Card 4: Aditi Patil -->
+  <g transform="translate(957, 66)">
+    <rect width="286" height="164" rx="12" fill="#1c1408" stroke="#f59e0b" stroke-width="1.6"/>
+    <rect x="16" y="16" width="136" height="24" rx="5" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+    <text x="84" y="32" text-anchor="middle" fill="#fde68a" class="mn" font-size="11" font-weight="700">TEAM MEMBER</text>
+    <text x="16" y="70" fill="#ffffff" class="hd" font-size="20">Aditi Patil</text>
+    <text x="16" y="92" fill="#fbbf24" class="mn" font-size="12.5" font-weight="700">@aditikp0907</text>
+    <text x="16" y="120" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">FastAPI Inference Core, RTSP</text>
+    <text x="16" y="138" fill="#cbd5e1" class="hd" font-size="12" font-weight="400">Ingestion &amp; Verification Suite</text>
+  </g>
+</svg>

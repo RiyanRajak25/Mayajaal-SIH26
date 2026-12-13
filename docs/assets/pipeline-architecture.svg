@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-label="MayaJaal End-to-End Video Analytics Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="100%" stop-color="#0a1423"/>
+    </linearGradient>
+    <pattern id="smallGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrowCyan" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#a855f7"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#ef4444"/>
+    </marker>
+    <style>
+      .flow { stroke-dasharray: 8 6; animation: dash 1.8s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .sub { font-family: 'Consolas', 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="560" rx="16" fill="url(#archBg)"/>
+  <rect width="1280" height="560" rx="16" fill="url(#smallGrid)"/>
+  <rect x="1.5" y="1.5" width="1277" height="557" rx="15" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="42" fill="#f8fafc" class="lbl" font-size="20" letter-spacing="1">REAL-TIME STAGGERED INFERENCE &amp; COMMAND PIPELINE</text>
+  <text x="36" y="64" fill="#94a3b8" class="sub" font-size="12.5">FastAPI + ONNX Runtime Execution Engine (BoundedSemaphore=2 | Dynamic Batch 2..6 | Frame-Mod-4 Scheduler)</text>
+  <rect x="1032" y="26" width="212" height="30" rx="6" fill="#064e3b" fill-opacity="0.55" stroke="#10b981"/>
+  <text x="1138" y="45" text-anchor="middle" fill="#6ee7b7" class="sub" font-size="12" font-weight="700">ZERO CLOUD LOCK-IN // EDGE</text>
+
+  <!-- Animated Connecting Flows -->
+  <path d="M 220 142 L 263 142" fill="none" stroke="#38bdf8" stroke-width="2.2" class="flow" marker-end="url(#arrowCyan)"/>
+  <path d="M 220 264 L 263 264" fill="none" stroke="#38bdf8" stroke-width="2.2" class="flow" marker-end="url(#arrowCyan)"/>
+  <path d="M 220 386 L 263 386" fill="none" stroke="#38bdf8" stroke-width="2.2" class="flow" marker-end="url(#arrowCyan)"/>
+  <path d="M 240 142 L 240 386" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.45"/>
+
+  <path d="M 484 195 L 537 154" fill="none" stroke="#10b981" stroke-width="2.2" class="flow" marker-end="url(#arrowGreen)"/>
+  <path d="M 484 268 L 537 268" fill="none" stroke="#f59e0b" stroke-width="2.2" class="flow" marker-end="url(#arrowAmber)"/>
+  <path d="M 484 342 L 537 382" fill="none" stroke="#a855f7" stroke-width="2.2" class="flow" marker-end="url(#arrowPurple)"/>
+
+  <path d="M 796 154 L 849 196" fill="none" stroke="#10b981" stroke-width="2.2" class="flow" marker-end="url(#arrowGreen)"/>
+  <path d="M 796 268 L 849 268" fill="none" stroke="#f59e0b" stroke-width="2.2" class="flow" marker-end="url(#arrowAmber)"/>
+  <path d="M 796 382 L 849 338" fill="none" stroke="#ef4444" stroke-width="2.2" class="flow" marker-end="url(#arrowRed)"/>
+
+  <path d="M 1036 268 L 1079 268" fill="none" stroke="#38bdf8" stroke-width="2.4" class="flow" marker-end="url(#arrowCyan)"/>
+
+  <!-- TIER 1: INGESTION -->
+  <text x="128" y="96" text-anchor="middle" fill="#38bdf8" class="sub" font-size="11.5" font-weight="700">1. LEGACY INGESTION</text>
+  <rect x="36" y="108" width="184" height="68" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="128" y="133" text-anchor="middle" fill="#e0f2fe" class="lbl" font-size="13.5">RTSP / TCP Feeds</text>
+  <text x="128" y="153" text-anchor="middle" fill="#94a3b8" class="sub" font-size="11">rtsp_loader.py • Low Delay</text>
+
+  <rect x="36" y="230" width="184" height="68" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="128" y="255" text-anchor="middle" fill="#e0f2fe" class="lbl" font-size="13.5">IP Webcam / HTTP</text>
+  <text x="128" y="275" text-anchor="middle" fill="#94a3b8" class="sub" font-size="11">/video &amp; /videofeed MJPEG</text>
+
+  <rect x="36" y="352" width="184" height="68" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <text x="128" y="377" text-anchor="middle" fill="#e0f2fe" class="lbl" font-size="13.5">USB &amp; MP4 Sandbox</text>
+  <text x="128" y="397" text-anchor="middle" fill="#94a3b8" class="sub" font-size="11">cam-idx • 200 MB Uploads</text>
+
+  <!-- TIER 2: CORE ENGINE -->
+  <text x="376" y="96" text-anchor="middle" fill="#34d399" class="sub" font-size="11.5" font-weight="700">2. RUNTIME ORCHESTRATOR</text>
+  <rect x="268" y="110" width="216" height="310" rx="12" fill="#0b1628" stroke="#10b981" stroke-width="1.8"/>
+  <text x="376" y="140" text-anchor="middle" fill="#34d399" class="lbl" font-size="15">ONNXEngine Core</text>
+  <text x="376" y="160" text-anchor="middle" fill="#94a3b8" class="sub" font-size="11">ORT_ENABLE_ALL + Cache</text>
+
+  <rect x="284" y="178" width="184" height="52" rx="8" fill="#111c33" stroke="#334155"/>
+  <text x="376" y="200" text-anchor="middle" fill="#f1f5f9" class="lbl" font-size="12.5">CUDA IO Binding</text>
+  <text x="376" y="218" text-anchor="middle" fill="#6ee7b7" class="sub" font-size="10.5">EXHAUSTIVE cuDNN + CPU</text>
+
+  <rect x="284" y="242" width="184" height="52" rx="8" fill="#111c33" stroke="#334155"/>
+  <text x="376" y="264" text-anchor="middle" fill="#f1f5f9" class="lbl" font-size="12.5">BoundedSemaphore(2)</text>
+  <text x="376" y="282" text-anchor="middle" fill="#67e8f9" class="sub" font-size="10.5">Max 4 Loaded Models</text>
+
+  <rect x="284" y="306" width="184" height="52" rx="8" fill="#111c33" stroke="#334155"/>
+  <text x="376" y="328" text-anchor="middle" fill="#f1f5f9" class="lbl" font-size="12.5">Preprocessor + NMS</text>
+  <text x="376" y="346" text-anchor="middle" fill="#fcd34d" class="sub" font-size="10.5">Dynamic Batch B=2..6</text>
+
+  <rect x="284" y="370" width="184" height="36" rx="6" fill="#064e3b" fill-opacity="0.5"/>
+  <text x="376" y="393" text-anchor="middle" fill="#a7f3d0" class="sub" font-size="11" font-weight="700">Frame % 4 Staggered Loop</text>
+
+  <!-- TIER 3: 3 PARALLEL AI LANES -->
+  <text x="669" y="96" text-anchor="middle" fill="#cbd5e1" class="sub" font-size="11.5" font-weight="700">3. MULTI-MODEL AI LANES</text>
+
+  <rect x="542" y="108" width="254" height="92" rx="10" fill="#0b1f1c" stroke="#10b981" stroke-width="1.5"/>
+  <text x="556" y="132" fill="#34d399" class="lbl" font-size="13">Frame % 4 == 0 | Threat &amp; Re-ID</text>
+  <text x="556" y="152" fill="#e2e8f0" class="sub" font-size="10.5">YOLO26n best.onnx (7 Classes)</text>
+  <text x="556" y="170" fill="#94a3b8" class="sub" font-size="10.5">ByteTrack + OSNet-x0.25 (512-D)</text>
+  <text x="556" y="187" fill="#6ee7b7" class="sub" font-size="10">Assigns global TRC-XXXX track ID</text>
+
+  <rect x="542" y="218" width="254" height="98" rx="10" fill="#1d1609" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="556" y="242" fill="#fbbf24" class="lbl" font-size="13">Frame % 4 == 1 | Dual-Stage ANPR</text>
+  <text x="556" y="262" fill="#e2e8f0" class="sub" font-size="10.5">YOLOv8s Vehicle + anpr_plate</text>
+  <text x="556" y="280" fill="#94a3b8" class="sub" font-size="10.5">EasyOCR / TrOCR + State Regex</text>
+  <text x="556" y="298" fill="#fcd34d" class="sub" font-size="10">IoU Plate Tracking on Stride-10</text>
+
+  <rect x="542" y="334" width="254" height="92" rx="10" fill="#190e26" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="556" y="358" fill="#c084fc" class="lbl" font-size="13">Frame % 4 == 2 | Face Biometrics</text>
+  <text x="556" y="378" fill="#e2e8f0" class="sub" font-size="10.5">YuNet 5-Pt + SFace 128-D Embed</text>
+  <text x="556" y="396" fill="#94a3b8" class="sub" font-size="10.5">CLAHE + Cosine Calibration</text>
+  <text x="556" y="413" fill="#e9d5ff" class="sub" font-size="10">Background Scanner (8 Feeds)</text>
+
+  <!-- TIER 4: SPATIAL + GLOBAL LOGIC -->
+  <text x="945" y="96" text-anchor="middle" fill="#fca5a5" class="sub" font-size="11.5" font-weight="700">4. FUSION &amp; GEOFENCE</text>
+  <rect x="854" y="138" width="182" height="114" rx="10" fill="#111827" stroke="#ef4444" stroke-opacity="0.8"/>
+  <text x="945" y="164" text-anchor="middle" fill="#fca5a5" class="lbl" font-size="13.5">Geofence Engine</text>
+  <text x="945" y="185" text-anchor="middle" fill="#cbd5e1" class="sub" font-size="10.5">Jordan Ray-Cast Polygon</text>
+  <text x="945" y="203" text-anchor="middle" fill="#cbd5e1" class="sub" font-size="10.5">CCW Normal Tripwires</text>
+  <text x="945" y="221" text-anchor="middle" fill="#fca5a5" class="sub" font-size="10">Bottom-Center Footpoint</text>
+  <text x="945" y="238" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">+ PIP Breach Snapshots</text>
+
+  <rect x="854" y="274" width="182" height="114" rx="10" fill="#111827" stroke="#22d3ee" stroke-opacity="0.8"/>
+  <text x="945" y="300" text-anchor="middle" fill="#67e8f9" class="lbl" font-size="13.5">Global Re-ID Store</text>
+  <text x="945" y="321" text-anchor="middle" fill="#cbd5e1" class="sub" font-size="10.5">EMA Feature Gallery</text>
+  <text x="945" y="339" text-anchor="middle" fill="#cbd5e1" class="sub" font-size="10.5">Haversine GPS Transit</text>
+  <text x="945" y="357" text-anchor="middle" fill="#67e8f9" class="sub" font-size="10">Spatial Co-Visibility</text>
+  <text x="945" y="374" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">Exclusion Filter</text>
+
+  <!-- TIER 5: OUTPUTS & COMMAND CONSOLE -->
+  <text x="1164" y="96" text-anchor="middle" fill="#67e8f9" class="sub" font-size="11.5" font-weight="700">5. COMMAND UI</text>
+  <rect x="1084" y="122" width="160" height="288" rx="12" fill="#091526" stroke="#22d3ee" stroke-width="1.6"/>
+  <text x="1164" y="150" text-anchor="middle" fill="#67e8f9" class="lbl" font-size="14">Tactical Console</text>
+  <text x="1164" y="169" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10.5">Next.js 15 • 11 Routes</text>
+
+  <rect x="1098" y="186" width="132" height="44" rx="7" fill="#162238" stroke="#ef4444" stroke-opacity="0.6"/>
+  <text x="1164" y="205" text-anchor="middle" fill="#fca5a5" class="lbl" font-size="11.5">WS Alert Push</text>
+  <text x="1164" y="221" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">/api/alerts/ws + QRT</text>
+
+  <rect x="1098" y="242" width="132" height="44" rx="7" fill="#162238" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="1164" y="261" text-anchor="middle" fill="#6ee7b7" class="lbl" font-size="11.5">14,349 km GIS</text>
+  <text x="1164" y="277" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">33 Nodes + Trails</text>
+
+  <rect x="1098" y="298" width="132" height="44" rx="7" fill="#162238" stroke="#f59e0b" stroke-opacity="0.6"/>
+  <text x="1164" y="317" text-anchor="middle" fill="#fcd34d" class="lbl" font-size="11.5">MJPEG Live HUD</text>
+  <text x="1164" y="333" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">1-4 Cam Sector Grid</text>
+
+  <rect x="1098" y="354" width="132" height="42" rx="7" fill="#162238" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="1164" y="372" text-anchor="middle" fill="#93c5fd" class="lbl" font-size="11.5">Forensic Vault</text>
+  <text x="1164" y="387" text-anchor="middle" fill="#94a3b8" class="sub" font-size="10">Snapshots &amp; Audits</text>
+
+  <!-- Bottom Pass-Through Note -->
+  <rect x="36" y="458" width="1208" height="72" rx="10" fill="#091322" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="58" y="486" fill="#34d399" class="sub" font-size="12" font-weight="700">FRAME % 4 == 3  [PASS-THROUGH HUD]</text>
+  <text x="342" y="486" fill="#cbd5e1" class="lbl" font-size="12.5">Renders latest cached threat boxes, ByteTrack trails, ANPR tags, and geofence overlays with zero heavy ONNX execution spike.</text>
+  <text x="58" y="511" fill="#94a3b8" class="sub" font-size="11.5">API Surface: /api/health • /api/auth • /api/cameras • /api/models • /api/inference • /api/stream • /api/tracking • /api/anpr • /api/faces • /api/geofences • /api/alerts</text>
+</svg>
